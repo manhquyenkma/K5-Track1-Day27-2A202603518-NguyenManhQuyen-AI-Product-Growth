@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Nguyễn Mạnh Quyền
+- Mã học viên: 2A202603518
+- Lớp: K5-Track1-AI-Product-Growth
+- Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 · Chuyển đổi Free -> Paid (7 ngày), hiện 5,1%, màu VÀNG (sát ngưỡng Đỏ < 5%).
+- Luật chạy đầu tiên: Luật 1 (L2 ⏹), vì tỷ lệ chuyển đổi trong Khối 2 là 5,1% rất sát ngưỡng Đỏ < 5% trong khi chi phí AI nhóm Free (2.500đ/user) đang đội CAC thực tế lên.
+- Tôi sẽ KHÔNG: Không đổ thêm tiền quảng cáo kéo user Free để bù số lượng user trả tiền mới dù đèn đỏ.
